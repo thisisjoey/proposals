@@ -29,6 +29,8 @@ cp -R pacer-ai-94t71vgdzzzy acme-$id
 
 Edit the copy, commit and push to `main`. The site updates in about a minute.
 
+GitHub Pages and browsers cache files for up to 10 minutes. After a CSS change, bump the version in the page's stylesheet link (`style.css?v=2` to `?v=3`) so phones load the new file.
+
 ## Rules
 
 - One folder per proposal, named `<client>-<12 random chars>` so nobody can guess another client's link.
